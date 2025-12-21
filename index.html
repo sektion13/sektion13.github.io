@@ -5,10 +5,31 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body>
+<style>
+	.hidden {
+		display:none;
+	}
+</style>
+		<script>
+			function pressed(){
+				alert("Erst am Weihnachtsabend sagte der Grinch !!!");
+			}
+		</script>
+<body width="100%" height="100%" >
 
-<video controls autoplay> 
-  <source src="./Fire.mp4" type="video/mp4" >
+	<div>
+		<p> Dein Geschenk kannst Du auspacken, wenn Du mich anklickst.
+
+		<p>
+		Aber erst am Weihnachstabend.
+		<p>
+		<img id="Image" src="./the-grinch-54.png"  height="250px" alt="Beschreibung" onclick="pressed()">
+	</div>
+
+	<div class="hidden">
+		<video controls autoplay> 
+  		<source src="./Fire.mp4" type="video/mp4" >
+	</div>
 </video>
 
 
@@ -17,8 +38,3 @@
 
 </body>
 </html>
-
-
-
-
-
